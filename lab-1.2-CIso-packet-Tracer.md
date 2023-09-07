@@ -1,5 +1,5 @@
 Welcome to the Mrees-Tech-Journal-140-Part-2 wiki!
-We set up package tracer and create a basic network to test  the application's features. 
+
 
 We set up package tracer and created a basic network to test the application's features. 
 
