@@ -7,6 +7,7 @@ I did not encounter any significant difficulty because I did the lab last year, 
 
 How do you deploy workstations and switches in Packet Tracer?
 You go to the item menu and drag it onto the screen, but you will need wires to connect all the switches. Because PCs require connections to operate. 
+
 How do you connect these devices with cables?
 I connect each port with the corresponding port to ensure the connection is valid. 
 
