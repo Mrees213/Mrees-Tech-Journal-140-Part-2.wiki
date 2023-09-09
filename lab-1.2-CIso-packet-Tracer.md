@@ -3,7 +3,7 @@ Welcome to the Mrees-Tech-Journal-140-Part-2 wiki!
 
 We set up package tracer and created a basic network to test the application's features. 
 
-I did not encounter any significant difficulty because I did the lab last year, so it was like a refresher project in which I would essentially relearn all the old techniques I had forgotten about. The most important thing that I remenberd is that most of problems were because of connections that configured correctly. 
+I did not encounter any significant difficulty because I did the lab last year, so it was like a refresher project in which I would essentially relearn all the old techniques I had forgotten about. The most important thing that I remembered is that most of problems were because of connections that weren't configured correctly so in the future I have to mindful of that.
 
 How do you deploy workstations and switches in Packet Tracer?
 You go to the item menu and drag it onto the screen, but you will need wires to connect all the switches. Because PCs require connections to operate. 
