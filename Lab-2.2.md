@@ -20,7 +20,3 @@ The ipconfig/all command is one I'm going to use when finding any address that i
 
 
 
-
-The IPconfig /all command is definely one i'm going to use when to find any address that iss nor mally diffcuklt to find. Regarldes I didn't have any issues but it was kind of diffcult skim through the diffeernet apprtuibe that an reply has to find the addresses. 
-
-
