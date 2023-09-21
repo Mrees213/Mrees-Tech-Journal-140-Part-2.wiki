@@ -7,10 +7,11 @@
  3. Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
 
 
-4. How do you set the gateway address on a workstation in Packet Tracer?
+4. Lab questions: 
+A. How do you set the gateway address on a workstation in Packet Tracer?
 
-5.How do you set the IP and subnet mask on different interfaces of a multilayer switch?
+B.How do you set the IP and subnet mask on different interfaces of a multilayer switch?
 
-6.How do you enter simulation mode in Packet Tracer?
+C.How do you enter simulation mode in Packet Tracer?
 
-7.How do you set which types of packets you want to see in Simulation Mode?
+D.How do you set which types of packets you want to see in Simulation Mode?
