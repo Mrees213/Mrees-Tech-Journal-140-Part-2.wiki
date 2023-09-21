@@ -7,8 +7,9 @@
 
 
 
-4. Document the use of "Simulation Mode"
+4. Lab Questions: 
+A. Document the use of "Simulation Mode"
 
-5. Document how to save configurations on routers
+B. Document how to save configurations on routers
 
-6.Enter useful Packet Tracer Tips/Tricks you pick up
+C. Enter useful Packet Tracer Tips/Tricks you pick up
