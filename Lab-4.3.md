@@ -11,13 +11,14 @@ I did not run into any issues.
 
 
 4. Lab Questions: 
+
 A. Document the use of "Simulation Mode"
 
-I used simulation mode to find the  HTTP packet.
+First click  on simulation mode and  then click on show all/none. Then flip over to edit all filters and click the check mark for the traffic you want.  Press the play button. Then go to machine to generate traffic.
 
 B. Document how to save configurations on routers
+Go onto the Router then the  click on the config tab and go into settings. Then click save on NVRAM.
 
-They usually automatically save if its a valid address.
 
 C. Enter useful Packet Tracer Tips/Tricks you pick up
 
