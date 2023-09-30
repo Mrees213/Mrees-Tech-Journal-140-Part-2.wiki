@@ -5,7 +5,7 @@ We configured and tested a simple routed network.
 The Tracert command was useful when testing the Ethernet connections because it would show to exact place where the ping was failing. 
 
 3. Any problems you ran into during the lab, and what troubleshooting steps you took to fix them.
-Yes I ran into some issues with connecting the route to PC Ping Me and PC4. After discover the issue was with the Ethernet ports I changed to layout of the router connections and managed to finally get them connected to the router. 
+Yes I ran into some issues with connecting the route to PC Ping Me and PC4. After discovering what  the issue was with the Ethernet ports.  I changed the layout of the router connections and managed to finally get them connected to the router. 
 
 4. Lab Questions
 a. How did you connect to a router?
